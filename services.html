@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Nexus AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#0f172a',
+                        primary: '#38bdf8',
+                        secondary: '#818cf8',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-900 text-slate-200 font-sans antialiased selection:bg-primary selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300 backdrop-blur-md bg-slate-900/80 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex-shrink-0 flex items-center gap-2 cursor-pointer">
+                    <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+                        <i class="fa-solid fa-brain text-white"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-white tracking-tight">Nexus<span class="text-primary">AI</span></span>
+                </a>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-slate-300 hover:text-primary transition-colors px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                        <a href="about.html" class="text-slate-300 hover:text-primary transition-colors px-3 py-2 rounded-md text-sm font-medium">About Us</a>
+                        <a href="services.html" class="text-primary px-3 py-2 rounded-md text-sm font-medium" aria-current="page">Services</a>
+                        <a href="contact.html" class="text-slate-300 hover:text-primary transition-colors px-3 py-2 rounded-md text-sm font-medium">Contact</a>
+                    </div>
+                </div>
+
+                <div class="hidden md:block">
+                    <a href="index.html#cta" class="bg-gradient-to-r from-primary to-secondary hover:from-secondary hover:to-primary text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-[0_0_15px_rgba(56,189,248,0.4)] hover:shadow-[0_0_25px_rgba(56,189,248,0.6)] transform hover:-translate-y-0.5">
+                        Get Started
+                    </a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button type="button" class="text-slate-300 hover:text-white focus:outline-none" aria-controls="mobile-menu" aria-expanded="false" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-slate-800 border-b border-slate-700" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="about.html" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">About Us</a>
+                <a href="services.html" class="text-primary block px-3 py-2 rounded-md text-base font-medium">Services</a>
+                <a href="contact.html" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Services Header -->
+    <section class="pt-32 pb-16 lg:pt-40 lg:pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6 text-white">
+                Solutions built for <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Scale</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-lg text-slate-400">
+                From natural language processing to complex predictive modeling, our suite of AI services covers all your enterprise needs.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services List -->
+    <section class="py-16 bg-slate-800/30 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Service 1 -->
+                <div class="flex gap-6 p-8 bg-slate-800 rounded-2xl border border-slate-700 hover:border-primary/50 transition-colors">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center text-3xl text-primary">
+                            <i class="fa-solid fa-language"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Natural Language Processing</h3>
+                        <p class="text-slate-400 mb-4 leading-relaxed">Extract meaning from text data. Our NLP models can perform sentiment analysis, entity recognition, and document summarization with state-of-the-art accuracy.</p>
+                        <a href="#" class="text-primary hover:text-white font-medium flex items-center gap-2 transition-colors">Learn more <i class="fa-solid fa-arrow-right text-sm"></i></a>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="flex gap-6 p-8 bg-slate-800 rounded-2xl border border-slate-700 hover:border-secondary/50 transition-colors">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 bg-secondary/10 rounded-xl flex items-center justify-center text-3xl text-secondary">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Computer Vision</h3>
+                        <p class="text-slate-400 mb-4 leading-relaxed">Analyze images and video in real-time. Detect objects, classify scenes, and automate visual inspection processes seamlessly.</p>
+                        <a href="#" class="text-secondary hover:text-white font-medium flex items-center gap-2 transition-colors">Learn more <i class="fa-solid fa-arrow-right text-sm"></i></a>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="flex gap-6 p-8 bg-slate-800 rounded-2xl border border-slate-700 hover:border-primary/50 transition-colors">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center text-3xl text-primary">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Predictive Analytics</h3>
+                        <p class="text-slate-400 mb-4 leading-relaxed">Forecast future trends based on historical data. Optimize supply chains, predict customer churn, and improve resource allocation.</p>
+                        <a href="#" class="text-primary hover:text-white font-medium flex items-center gap-2 transition-colors">Learn more <i class="fa-solid fa-arrow-right text-sm"></i></a>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="flex gap-6 p-8 bg-slate-800 rounded-2xl border border-slate-700 hover:border-secondary/50 transition-colors">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 bg-secondary/10 rounded-xl flex items-center justify-center text-3xl text-secondary">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Generative AI</h3>
+                        <p class="text-slate-400 mb-4 leading-relaxed">Create high-quality text, code, and images automatically. Empower your creative and engineering teams with intelligent co-pilots.</p>
+                        <a href="#" class="text-secondary hover:text-white font-medium flex items-center gap-2 transition-colors">Learn more <i class="fa-solid fa-arrow-right text-sm"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-24 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-primary font-semibold tracking-wide uppercase mb-3">Pricing</h2>
+                <h3 class="text-3xl font-bold text-white">Transparent pricing for teams of all sizes</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Starter Plan -->
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 flex flex-col">
+                    <h4 class="text-xl font-bold text-white mb-2">Starter</h4>
+                    <p class="text-slate-400 text-sm mb-6">Perfect for small teams exploring AI.</p>
+                    <div class="text-4xl font-bold text-white mb-6">$49<span class="text-lg text-slate-500 font-normal">/mo</span></div>
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-center gap-3 text-slate-300"><i class="fa-solid fa-check text-primary"></i> 10,000 API calls/mo</li>
+                        <li class="flex items-center gap-3 text-slate-300"><i class="fa-solid fa-check text-primary"></i> Pre-trained models</li>
+                        <li class="flex items-center gap-3 text-slate-300"><i class="fa-solid fa-check text-primary"></i> Community support</li>
+                    </ul>
+                    <a href="#" class="w-full py-3 px-4 rounded-full border border-slate-600 text-center text-white hover:bg-slate-700 transition-colors font-medium">Get Started</a>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="bg-gradient-to-b from-slate-800 to-slate-900 rounded-2xl border-2 border-primary p-8 flex flex-col relative transform md:-translate-y-4 shadow-[0_0_30px_rgba(56,189,248,0.15)]">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-primary text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Most Popular</div>
+                    <h4 class="text-xl font-bold text-white mb-2">Professional</h4>
+                    <p class="text-slate-400 text-sm mb-6">For scaling companies with production needs.</p>
+                    <div class="text-4xl font-bold text-white mb-6">$199<span class="text-lg text-slate-500 font-normal">/mo</span></div>
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-center gap-3 text-slate-300"><i class="fa-solid fa-check text-primary"></i> 100,000 API calls/mo</li>
+                        <li class="flex items-center gap-3 text-slate-300"><i class="fa-solid fa-check text-primary"></i> Custom model fine-tuning</li>
+                        <li class="flex items-center gap-3 text-slate-300"><i class="fa-solid fa-check text-primary"></i> Priority email support</li>
+                        <li class="flex items-center gap-3 text-slate-300"><i class="fa-solid fa-check text-primary"></i> Advanced analytics</li>
+                    </ul>
+                    <a href="#" class="w-full py-3 px-4 rounded-full bg-gradient-to-r from-primary to-secondary hover:from-secondary hover:to-primary text-center text-white transition-all font-medium shadow-lg transform hover:-translate-y-0.5">Start Free Trial</a>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 flex flex-col">
+                    <h4 class="text-xl font-bold text-white mb-2">Enterprise</h4>
+                    <p class="text-slate-400 text-sm mb-6">Custom solutions for large organizations.</p>
+                    <div class="text-4xl font-bold text-white mb-6">Custom</div>
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-center gap-3 text-slate-300"><i class="fa-solid fa-check text-primary"></i> Unlimited API calls</li>
+                        <li class="flex items-center gap-3 text-slate-300"><i class="fa-solid fa-check text-primary"></i> On-premise deployment</li>
+                        <li class="flex items-center gap-3 text-slate-300"><i class="fa-solid fa-check text-primary"></i> Dedicated account manager</li>
+                        <li class="flex items-center gap-3 text-slate-300"><i class="fa-solid fa-check text-primary"></i> 99.99% Uptime SLA</li>
+                    </ul>
+                    <a href="contact.html" class="w-full py-3 px-4 rounded-full border border-slate-600 text-center text-white hover:bg-slate-700 transition-colors font-medium">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 pt-20 pb-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
+                <div class="flex items-center gap-2 mb-4 md:mb-0">
+                    <div class="w-6 h-6 rounded bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+                        <i class="fa-solid fa-brain text-white text-xs"></i>
+                    </div>
+                    <span class="text-lg font-bold text-white tracking-tight">Nexus<span class="text-primary">AI</span></span>
+                </div>
+                <p class="text-slate-500 text-sm">© 2026 Nexus AI Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
